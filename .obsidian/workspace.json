@@ -11,32 +11,20 @@
             "id": "0d5e4197c3ed6f8f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "StudioPracticeExampleVault/DailyNotes/2026-09-23.md",
-                "mode": "source",
-                "source": false
+                "file": "WIP1/DailyNotes/2026-10-27 Wip process.canvas",
+                "viewState": {
+                  "x": 200.28191368136754,
+                  "y": -727.7662540365106,
+                  "zoom": 1
+                }
               },
-              "icon": "lucide-file",
-              "title": "2026-09-23"
-            }
-          },
-          {
-            "id": "e0ce303f4e871b82",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/DailyNotes/2026-10-01.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-10-01"
+              "icon": "lucide-layout-dashboard",
+              "title": "2026-10-27 Wip process"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "ebea33f7fc61078c",
@@ -114,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "StudioPracticeExampleVault/DailyNotes/2026-10-01.md",
+                "file": "Picture reference/wax sheet experiment.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -189,8 +177,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,18 +190,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "e0ce303f4e871b82",
+  "active": "0d5e4197c3ed6f8f",
   "lastOpenFiles": [
-    "c60b889d4ffc8543d7f97c8cd90add1f.png",
-    "StudioPracticeExampleVault/DailyNotes/2026-09-23.md",
-    "StudioPracticeExampleVault/DailyNotes/2026-10-01.md",
+    "WIP1/DailyNotes/2026-11-19.canvas",
+    "A4 - 1.png",
+    "Temporal_Layers_6_custom (8).png",
+    "Temporal_Layers_6_custom (7).png",
+    "Temporal_Layers_6_custom (6).png",
+    "Temporal_Layers_6_custom (5).png",
+    "Temporal_Layers_6_custom (4).png",
+    "Temporal_Layers_6_custom (3).png",
+    "Temporal_Layers_6_custom (2).png",
+    "Temporal_Layers_6_custom (1).png",
+    "Temporal_Layers_6_custom.png",
+    "WIP1/DailyNotes/2026-10-27 Wip process.canvas",
+    "WIP1/DailyNotes/2026-10-14 ideas for WIP1.md",
+    "WIP1/FeedbackNotes/2026-10-14 Summer Project.md",
+    "Reference/1935701.1935704.pdf",
+    "Reference/978-3-642-12553-9_7.pdf",
+    "WIP1/FeedbackNotes/2026-10-28 wip1 material and techinical.md",
     "README.md",
-    "StudioPracticeExampleVault/TagQueries.md",
-    "StudioPracticeExampleVault/Help using Obsidian.md",
-    "StudioPracticeExampleVault/ReadingList/A list of things I want to read.md",
-    "StudioPracticeExampleVault/Media/MySketches/StickFigure.png",
-    "StudioPracticeExampleVault/Media/ArtistExamples/KeithHaring.jpeg",
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "Untitled.md",
+    "Untitled.canvas",
+    "Untitled.base",
+    "2026-10-29.md",
+    "Untitled 3.base",
+    "Picture reference/wax sheet experiment.md",
+    "WIP1/DailyNotes/2026-10-01.md",
+    "WIP1/Media/ArtistExamples/2026-10-27 technical references.md",
+    "WIP1/ReadingList/A list of things I want to read.md",
+    "WIP1/Dumping ground.md",
+    "WIP1/Help using Obsidian.md",
+    "WIP1/TagQueries.md",
     "StudioPracticeExampleVault/FeedbackNotes/23.09.26 Example.md",
-    "StudioPracticeExampleVault/FeedbackNotes/00.00.26 Template.md"
+    "StudioPracticeExampleVault/FeedbackNotes/00.00.26 Template.md",
+    "Picture reference",
+    "Reference",
+    "StudioPracticeExampleVault/DailyNotes/2026-09-23.md"
   ]
 }
