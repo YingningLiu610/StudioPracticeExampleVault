@@ -11,17 +11,12 @@
             "id": "0d5e4197c3ed6f8f",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "image",
               "state": {
-                "file": "WIP1/DailyNotes/2026-10-27 Wip process.canvas",
-                "viewState": {
-                  "x": 200.28191368136754,
-                  "y": -727.7662540365106,
-                  "zoom": 1
-                }
+                "file": "Temporal_Layers_6_custom (3).png"
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "2026-10-27 Wip process"
+              "icon": "lucide-image",
+              "title": "Temporal_Layers_6_custom (3)"
             }
           }
         ]
@@ -102,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Picture reference/wax sheet experiment.md",
+                "file": "Temporal_Layers_6_custom (3).png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,10 +187,11 @@
   },
   "active": "0d5e4197c3ed6f8f",
   "lastOpenFiles": [
+    "Temporal_Layers_6_custom (7).png",
+    "WIP1/DailyNotes/2026-10-27 Wip process.canvas",
     "WIP1/DailyNotes/2026-11-19.canvas",
     "A4 - 1.png",
     "Temporal_Layers_6_custom (8).png",
-    "Temporal_Layers_6_custom (7).png",
     "Temporal_Layers_6_custom (6).png",
     "Temporal_Layers_6_custom (5).png",
     "Temporal_Layers_6_custom (4).png",
@@ -203,7 +199,6 @@
     "Temporal_Layers_6_custom (2).png",
     "Temporal_Layers_6_custom (1).png",
     "Temporal_Layers_6_custom.png",
-    "WIP1/DailyNotes/2026-10-27 Wip process.canvas",
     "WIP1/DailyNotes/2026-10-14 ideas for WIP1.md",
     "WIP1/FeedbackNotes/2026-10-14 Summer Project.md",
     "Reference/1935701.1935704.pdf",
